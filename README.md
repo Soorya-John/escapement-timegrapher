@@ -64,7 +64,7 @@ Open http://127.0.0.1:4173/escapement-timegrapher/ in your browser. The trailing
 
 ## Windows
 
-The release provides Escapement-Windows-x64.exe, a portable Windows x64 executable with its own Chromium/Electron runtime and bundled application. It works offline immediately. Browser and desktop stores are separate, and JSON backup/restore transfers records between them.
+The release provides Escapement-Windows-x64.exe, a portable Windows x64 executable with its own Chromium/Electron runtime and bundled application. It works offline immediately. Browser and desktop stores are separate. To transfer records, open **Records** in the source installation and select **Backup JSON**. In the destination installation, open **Records**, select **Restore JSON**, and choose that file. Restore merges the backup and skips IDs already in the destination. Review any restored calibration before using it with a different microphone or computer.
 
 ~~~sh
 npm ci
