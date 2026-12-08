@@ -16,6 +16,8 @@ Built-in microphones, USB microphones and contact pickups work when exposed as b
 
 Save profiles in Collection. Save measurement windows from Workbench. Records supports filtering, comparison weights, notes, individual deletion, CSV and versioned JSON backups. Six-position testing prompts for every repositioning and discards stabilization audio from each measurement. Invalid positions remain visibly rejected. An acoustic positional mean is a bench estimate.
 
+To export measurements for a spreadsheet, open **Records**, set the search, source and position filters, then select **Export CSV**. The download follows the current filters and sort order. Clear the filters to export all measurements.
+
 Amplitude is a conditional Swiss-lever estimate. Unresolved pulse signatures produce an unavailable value. Other escapements use rate-only mode. Synthetic validation establishes computational behavior on the tested signals. Real-watch and independent-instrument validation remain outstanding.
 
 ## Development
