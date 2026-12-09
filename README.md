@@ -14,6 +14,8 @@ Choose **Try demo** to analyze generated PCM without microphone permission. Scen
 
 Built-in microphones, USB microphones and contact pickups work when exposed as browser audio inputs. Chrome or Edge on desktop is the primary tested browser. Browser/platform microphone processing and clock quality affect the result. AudioWorklet requires HTTPS or localhost.
 
+To analyze an existing recording, open **Demo and file input** in **Workbench**, then choose **Analyze an audio file**. Use a recording 4 to 120 seconds long and up to 24 MiB in a format your browser can decode. Escapement analyzes the first channel locally.
+
 Save profiles in Collection. Save measurement windows from Workbench. Records supports filtering, comparison weights, notes, individual deletion, CSV and versioned JSON backups. Six-position testing prompts for every repositioning and discards stabilization audio from each measurement. Invalid positions remain visibly rejected. An acoustic positional mean is a bench estimate.
 
 To export measurements for a spreadsheet, open **Records**, set the search, source and position filters, then select **Export CSV**. The download follows the current filters and sort order. Clear the filters to export all measurements.
